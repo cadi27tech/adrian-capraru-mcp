@@ -103,3 +103,11 @@ A new release: bump `version` in `package.json`, `manifest.json` and `server.jso
 ## Licence
 
 MIT. Adrian Capraru, [adriancapraru.com](https://adriancapraru.com). The drawing is generated with [blueprint-svg](https://github.com/cadi27tech/blueprint-svg).
+
+## Book a Free 30-Min Technical Pre-Audit
+
+Direct EU B2B AI and finance automation (EU SRL / VAT, EET) - zero agency markup. Bring one manual process eating your team's hours and get an honest automate vs. do not automate verdict plus rough payback math.
+
+- **Book free 30-min Pre-Audit:** https://cal.com/adriancapraru/pre-audit
+- **Partner model (MSPs, accounting firms, agencies):** https://adriancapraru.com/partners
+- **Direct email:** hello@adriancapraru.com
